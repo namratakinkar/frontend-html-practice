@@ -38,6 +38,233 @@ Practice of Nested Ordered Lists.
 - Nested Lists
 - HTML Basic Structure
 
+## 5. HTML Table Tags
+
+HTML Table is used to display data in rows and columns.
+
+### Important Table Tags and Their Uses
+
+| Tag | Uses |
+|---|---|
+| `<table>` | Used to create an HTML table. |
+| `<tr>` | Used to create a table row. |
+| `<th>` | Used to define table headings. |
+| `<td>` | Used to display table data. |
+| `<caption>` | Used to add a title to the table. |
+| `<thead>` | Used to group table header content. |
+| `<tbody>` | Used to group table body content. |
+| `<tfoot>` | Used to group table footer content. |
+| `<colgroup>` | Used to group columns in a table. |
+| `<col>` | Used to define properties for table columns. |
+
+### Example: Student Table
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Table</title>
+</head>
+<body>
+
+    <table border="1">
+        <caption>Student Details</caption>
+
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Course</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>101</td>
+                <td>Rahul</td>
+                <td>Python</td>
+            </tr>
+
+            <tr>
+                <td>102</td>
+                <td>Priya</td>
+                <td>HTML</td>
+            </tr>
+        </tbody>
+
+        <tfoot>
+            <tr>
+                <td colspan="3">Total Students: 2</td>
+            </tr>
+        </tfoot>
+    </table>
+
+</body>
+</html>
+```
+
+---
+
+## 6. HTML Forms
+
+HTML Forms are used to collect information from users.
+
+### Important Form Tags and Their Uses
+
+| Tag | Uses |
+|---|---|
+| `<form>` | Used to create an HTML form. |
+| `<label>` | Used to define a label for an input field. |
+| `<input>` | Used to create different input fields. |
+| `<textarea>` | Used to enter multiple lines of text. |
+| `<button>` | Used to create a clickable button. |
+| `<select>` | Used to create a dropdown list. |
+| `<option>` | Used to define options in a dropdown list. |
+| `<optgroup>` | Used to group related dropdown options. |
+| `<fieldset>` | Used to group related form elements. |
+| `<legend>` | Used to add a title to a fieldset. |
+| `<datalist>` | Used to provide predefined input suggestions. |
+| `<output>` | Used to display the result of a calculation. |
+
+### Important Input Types and Their Uses
+
+| Input Type | Uses |
+|---|---|
+| `text` | Used to enter text. |
+| `password` | Used to enter a password. |
+| `email` | Used to enter an email address. |
+| `number` | Used to enter numeric values. |
+| `tel` | Used to enter a telephone number. |
+| `url` | Used to enter a website URL. |
+| `search` | Used to create a search field. |
+| `date` | Used to select a date. |
+| `time` | Used to select a time. |
+| `datetime-local` | Used to select local date and time. |
+| `month` | Used to select a month. |
+| `week` | Used to select a week. |
+| `color` | Used to select a color. |
+| `file` | Used to upload a file. |
+| `checkbox` | Used to select multiple options. |
+| `radio` | Used to select one option from a group. |
+| `range` | Used to select a value using a slider. |
+| `hidden` | Used to store hidden form data. |
+| `submit` | Used to submit form data. |
+| `reset` | Used to reset form fields. |
+| `button` | Used to create a clickable button. |
+| `image` | Used to create an image-based submit button. |
+
+### Important Form Attributes and Their Uses
+
+| Attribute | Uses |
+|---|---|
+| `action` | Specifies where form data is sent. |
+| `method` | Specifies the GET or POST method. |
+| `name` | Defines the name of an input field. |
+| `id` | Defines a unique identifier. |
+| `value` | Specifies the input value. |
+| `placeholder` | Displays a hint inside an input field. |
+| `required` | Makes an input field mandatory. |
+| `readonly` | Makes an input field read-only. |
+| `disabled` | Disables an input field. |
+| `min` | Defines the minimum value. |
+| `max` | Defines the maximum value. |
+| `maxlength` | Defines the maximum text length. |
+| `minlength` | Defines the minimum text length. |
+| `checked` | Preselects a checkbox or radio button. |
+| `selected` | Preselects a dropdown option. |
+| `multiple` | Allows multiple selections. |
+| `accept` | Specifies accepted file types. |
+| `autocomplete` | Controls automatic input suggestions. |
+| `autofocus` | Automatically focuses an input field. |
+| `pattern` | Defines a pattern for input validation. |
+
+### Example: Student Registration Form
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Form</title>
+</head>
+<body>
+
+    <h1>Student Registration Form</h1>
+
+    <form>
+
+        <fieldset>
+            <legend>Personal Details</legend>
+
+            <label>Name:</label>
+            <input type="text" placeholder="Enter Name">
+
+            <br><br>
+
+            <label>Email:</label>
+            <input type="email">
+
+            <br><br>
+
+            <label>Password:</label>
+            <input type="password">
+
+            <br><br>
+
+            <label>Gender:</label>
+            <input type="radio" name="gender"> Male
+            <input type="radio" name="gender"> Female
+
+            <br><br>
+
+            <label>Skills:</label>
+            <input type="checkbox"> HTML
+            <input type="checkbox"> CSS
+
+            <br><br>
+
+            <label>Course:</label>
+            <select>
+                <option>Python</option>
+                <option>Java</option>
+                <option>HTML</option>
+            </select>
+
+            <br><br>
+
+            <label>Address:</label>
+            <textarea></textarea>
+
+            <br><br>
+
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+
+        </fieldset>
+
+    </form>
+
+</body>
+</html>
+```
+
+---
+
+## 7. HTML Concepts Practiced
+
+- HTML Table Tags
+- HTML Form Tags
+- Table Rows and Columns
+- Table Headings and Data
+- Colspan and Rowspan
+- Input Types and Attributes
+- Radio Buttons and Checkboxes
+- Dropdown Lists and Textarea
+- Student Registration Form
+
+## Conclusion
+
+I learned how to create HTML tables and forms using different HTML tags, input types and attributes.
+
 ## 💻 Technologies Used
 
 - HTML5
