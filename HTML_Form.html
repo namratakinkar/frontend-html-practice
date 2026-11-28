@@ -1,0 +1,129 @@
+
+<!-- ================================== -->
+ <!--            HTML FORM              -->
+ <!-- ================================== -->
+
+  <!-- Important Form Tags and Their Uses
+
+| Tag | Uses |
+|---|---|
+| `<form>` | Used to create an HTML form. |
+| `<label>` | Used to define a label for an input field. |
+| `<input>` | Used to create different input fields. |
+| `<textarea>` | Used to enter multiple lines of text. |
+| `<button>` | Used to create a clickable button. |
+| `<select>` | Used to create a dropdown list. |
+| `<option>` | Used to define options in a dropdown list. |
+| `<optgroup>` | Used to group related dropdown options. |
+| `<fieldset>` | Used to group related form elements. |
+| `<legend>` | Used to add a title to a fieldset. |
+| `<datalist>` | Used to provide predefined input suggestions. |
+| `<output>` | Used to display the result of a calculation. |
+
+### Important Input Types and Their Uses
+
+| Input Type | Uses |
+|---|---|
+| `text` | Used to enter text. |
+| `password` | Used to enter a password. |
+| `email` | Used to enter an email address. |
+| `number` | Used to enter numeric values. |
+| `tel` | Used to enter a telephone number. |
+| `url` | Used to enter a website URL. |
+| `search` | Used to create a search field. |
+| `date` | Used to select a date. |
+| `time` | Used to select a time. |
+| `datetime-local` | Used to select local date and time. |
+| `month` | Used to select a month. |
+| `week` | Used to select a week. |
+| `color` | Used to select a color. |
+| `file` | Used to upload a file. |
+| `checkbox` | Used to select multiple options. |
+| `radio` | Used to select one option from a group. |
+| `range` | Used to select a value using a slider. |
+| `hidden` | Used to store hidden form data. |
+| `submit` | Used to submit form data. |
+| `reset` | Used to reset form fields. |
+| `button` | Used to create a clickable button. |
+| `image` | Used to create an image-based submit button. |
+
+### Important Form Attributes and Their Uses
+
+| Attribute | Uses |
+|---|---|
+| `action` | Specifies where form data is sent. |
+| `method` | Specifies the GET or POST method. |
+| `name` | Defines the name of an input field. |
+| `id` | Defines a unique identifier. |
+| `value` | Specifies the input value. |
+| `placeholder` | Displays a hint inside an input field. |
+| `required` | Makes an input field mandatory. |
+| `readonly` | Makes an input field read-only. |
+| `disabled` | Disables an input field. |
+| `min` | Defines the minimum value. |
+| `max` | Defines the maximum value. |
+| `maxlength` | Defines the maximum text length. |
+| `minlength` | Defines the minimum text length. |
+| `checked` | Preselects a checkbox or radio button. |
+| `selected` | Preselects a dropdown option. |
+| `multiple` | Allows multiple selections. |
+| `accept` | Specifies accepted file types. |
+| `autocomplete` | Controls automatic input suggestions. |
+| `autofocus` | Automatically focuses an input field. |
+| `pattern` | Defines a pattern for input validation. |
+
+ -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Form</title>
+</head>
+<body>
+
+    <h1>Student Registration Form</h1>
+
+    <form>
+
+        Name:
+        <input type="text" placeholder="Enter Name">
+
+        <br><br>
+
+        Email:
+        <input type="email" placeholder="Enter Email">
+
+        <br><br>
+
+        Password:
+        <input type="password" placeholder="Enter Password">
+
+        <br><br>
+
+        Gender:
+        <input type="radio" name="gender"> Male
+        <input type="radio" name="gender"> Female
+
+        <br><br>
+
+        Course:
+        <select>
+            <option>Python</option>
+            <option>Java</option>
+            <option>HTML</option>
+        </select>
+
+        <br><br>
+
+        Address:
+        <textarea></textarea>
+
+        <br><br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+
+    </form>
+
+</body>
+</html>
